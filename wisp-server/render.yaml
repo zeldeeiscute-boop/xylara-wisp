@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: xylara-wisp
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://mys.view.miinideck.com
